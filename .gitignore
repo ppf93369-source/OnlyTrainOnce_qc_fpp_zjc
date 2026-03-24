@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local environments
+venv/
+.venv/
+.conda311/
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime outputs
+logs/
+logger/
+runs/
+artifacts/
+*.log
+r18_train_lr-*.txt
+
+# Data and large model artifacts
+data/
+pretrained/
+pruned_models/
+model_visualize/
+
+# OS
+Thumbs.db
+Desktop.ini

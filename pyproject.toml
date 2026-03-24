@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "only_train_once"
+version = "3.0.1"
+description = "Only Train Once (OTO): Automatic One-Shot General DNN Training and Compression Framework"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Tianyi Chen", email = "tiachen@microsoft.com" }
+]
+keywords = ["automatic", "one-shot", "structured pruning", "sparse optimization"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+dependencies = [
+  "torch>=2.5.0",
+  "torchvision>=0.20.0",
+  "onnx>=1.16.0",
+  "numpy>=1.24.0",
+  "scikit-learn>=1.3.0",
+  "pydot>=2.0.0",
+  "graphviz>=0.20.0",
+  "tensorboard>=2.15.0",
+  "matplotlib>=3.8.0",
+  "PyYAML>=6.0.0",
+  "torchattacks>=3.5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tianyic/only_train_once"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["only_train_once*"]

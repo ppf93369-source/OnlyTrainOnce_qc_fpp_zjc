@@ -1,0 +1,18 @@
+# 训练参数
+train:
+  batch_size: 128
+  epochs: 50
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 5e-4
+
+# 模型参数
+model:
+  name: "resnet18"
+  pretrained: False
+  num_classes: 10
+
+# 剪枝参数
+pruning:
+  ratio: 0.5
+  global_pruning: True
